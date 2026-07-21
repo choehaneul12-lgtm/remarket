@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReMarket | 중고거래, 안전하게 시작하세요</title>
+<meta name="description" content="ReMarket과 함께 안전하고 신뢰할 수 있는 중고거래를 시작해보세요.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">ReMarket</a>
+    <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">중고거래 플랫폼</p>
+      <h1>중고거래,<br>안전하게<br>시작하세요</h1>
+      <p class="hero-sub">지금 앱을 다운로드하고 첫 거래를 시작해보세요.</p>
+      <button class="btn btn-primary hero-cta" data-scroll="#download">앱 다운로드 하기</button>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>120만+</strong>
+          <span>누적거래</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>98.2%</strong>
+          <span>만족도</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trust / Safety ===== -->
+  <section class="section trust">
+    <div class="wrap">
+      <p class="section-eyebrow">거래의 모든 순간에서</p>
+      <h2 class="section-title">안심을 드립니다</h2>
+      <p class="section-desc">믿을 수 있는 안전한 거래환경을 제공합니다</p>
+
+      <div class="card card-feature">
+        <span class="badge-icon check-icon" aria-hidden="true">✓</span>
+        <h3>365일 안전 거래보장</h3>
+        <p>문제 발생시 100% 환불 보장해드려요</p>
+        <button class="link-arrow" data-scroll="#faq">안전거래 알아보기 →</button>
+      </div>
+
+      <div class="card card-simple">
+        <span class="badge-icon dot-icon" aria-hidden="true">●</span>
+        <div>
+          <h3>믿을 수 있는 인증</h3>
+          <p>본인인증 완료 회원과만 거래해요</p>
+        </div>
+      </div>
+
+      <div class="card card-simple">
+        <span class="badge-icon chat-icon" aria-hidden="true">◆</span>
+        <div>
+          <h3>실시간 채팅 상담</h3>
+          <p>궁금한 점은 언제든 물어보세요</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="section steps">
+    <div class="wrap">
+      <p class="section-eyebrow">처음이라면, 이렇게</p>
+      <h2 class="section-title">세 단계로<br>거래가 완성됩니다</h2>
+      <p class="section-desc">쉽고 빠르게, 누구나 쉽게 시작할 수 있어요</p>
+
+      <ol class="step-list">
+        <li class="step">
+          <span class="step-no">STEP 01</span>
+          <h3>상품 등록하기</h3>
+          <p>판매하고 싶은 상품을 사진과 함께 올려보세요</p>
+        </li>
+        <li class="step">
+          <span class="step-no">STEP 02</span>
+          <h3>구매자와 채팅</h3>
+          <p>실시간 채팅으로 궁금한 점을 나눠보세요</p>
+        </li>
+        <li class="step">
+          <span class="step-no">STEP 03</span>
+          <h3>안전하게 거래완료</h3>
+          <p>안전결제 시스템으로 믿고 거래하세요</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section class="section reviews">
+    <div class="wrap">
+      <p class="section-eyebrow">실제 이용자들의</p>
+      <h2 class="section-title">생생한 후기</h2>
+
+      <div class="rating-summary">
+        <strong class="rating-score">4.9</strong>
+        <div class="rating-meta">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span class="rating-count">12,500+ 누적 리뷰</span>
+        </div>
+      </div>
+
+      <ul class="review-list" id="reviewList"></ul>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <h2 class="section-title small">궁금한 점이<br>있으신가요?</h2>
+      <p class="section-desc">이메일을 남겨주시면 자세히 안내해드릴게요</p>
+
+      <form class="subscribe-form" id="subscribeForm">
+        <input type="email" id="emailInput" placeholder="이메일을 입력해주세요" required aria-label="이메일 주소">
+        <button type="submit" class="btn btn-primary">문의하기</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </div>
+  </section>
+
+  <!-- ===== Final CTA ===== -->
+  <section class="section cta-final" id="download">
+    <div class="wrap">
+      <p class="cta-eyebrow">지금 시작하기</p>
+      <h2>첫 거래를<br>경험해보세요</h2>
+      <p class="cta-desc">지금 앱을 다운로드하고<br>안전한 거래를 시작하세요</p>
+      <button class="btn btn-light" id="downloadBtn">앱 다운로드 하기</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-logo">ReMarket</p>
+    <nav class="footer-links">
+      <a href="#faq">이용약관</a>
+      <a href="#faq">개인정보처리방침</a>
+      <a href="#faq">고객센터</a>
+    </nav>
+    <p class="footer-copy">© 2026 ReMarket. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
